@@ -10,17 +10,17 @@ Use this pattern for the PR title:
 - type(scope): summary
 
 Allowed types:
-- feat
-- fix
-- docs
-- style
-- refactor
-- perf
-- test
-- build
-- ci
-- chore
-- revert
+- feat: Add a new feature.
+- fix: Correct a bug.
+- docs: Change documentation.
+- style: Change formatting without affecting behavior.
+- refactor: Restructure code without changing behavior.
+- perf: Improve performance.
+- test: Add or update tests.
+- build: Change the build system or dependencies.
+- ci: Change continuous integration configuration or scripts.
+- chore: Perform routine maintenance.
+- revert: Undo a previous change.
 
 ## Risk Level
 - [ ] low
