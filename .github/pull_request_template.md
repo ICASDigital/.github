@@ -1,5 +1,5 @@
 ## What this does
-Describe what changed and why.
+*Describe what changed and why.*
 
 ## Azure DevOps Work Items
 - Primary: AB#
@@ -11,7 +11,7 @@ Describe what changed and why.
 - [ ] high
 
 ## Testing
-List tests run and validation performed.
+*List tests run and validation performed.*
 
 ## Checklist
 - [ ] PR title follows [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) format
